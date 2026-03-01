@@ -1,0 +1,5 @@
+C:/Users/bleze/Documents/screenshotter1/build/5_15_18_mingw64_static-Debug/CMakeFiles/ScreenSnapper.dir
+C:/Users/bleze/Documents/screenshotter1/build/5_15_18_mingw64_static-Debug/CMakeFiles/edit_cache.dir
+C:/Users/bleze/Documents/screenshotter1/build/5_15_18_mingw64_static-Debug/CMakeFiles/rebuild_cache.dir
+C:/Users/bleze/Documents/screenshotter1/build/5_15_18_mingw64_static-Debug/CMakeFiles/ScreenSnapper_autogen_timestamp_deps.dir
+C:/Users/bleze/Documents/screenshotter1/build/5_15_18_mingw64_static-Debug/CMakeFiles/ScreenSnapper_autogen.dir
